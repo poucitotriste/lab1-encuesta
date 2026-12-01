@@ -20,3 +20,31 @@ footer {
 h2 {
     margin-top: 0;
 }
+
+.form-field {
+    margin-bottom: 12px;
+}
+
+.form-field > label {
+    display: block;
+    margin-bottom: 4px;
+}
+
+input[type="text"],
+input[type="email"] {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 6px;
+    font: inherit;
+}
+
+.field-help {
+    margin: 4px 0 0;
+    font-size: 14px;
+}
+
+button {
+    padding: 7px 12px;
+    font: inherit;
+    cursor: pointer;
+}
