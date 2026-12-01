@@ -1,7 +1,10 @@
+import Header from "./components/Header.jsx";
+
 const App = () => (
-  <main>
-    <h1>Encuesta de la clase</h1>
-  </main>
+  <>
+    <Header />
+    <main />
+  </>
 );
 
 export default App;
