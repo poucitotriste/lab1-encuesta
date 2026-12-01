@@ -63,3 +63,10 @@ legend {
 .question-progress {
     margin-top: 0;
 }
+.choice-option {
+    margin-bottom: 6px;
+}
+
+.choice-option input {
+    margin-right: 6px;
+}
