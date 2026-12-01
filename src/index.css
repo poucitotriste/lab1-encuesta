@@ -70,3 +70,24 @@ legend {
 .choice-option input {
     margin-right: 6px;
 }
+textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 6px;
+    font: inherit;
+    resize: vertical;
+}
+select {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 6px;
+    font: inherit;
+}
+
+.checkbox-field {
+    margin-bottom: 12px;
+}
+
+.checkbox-field input {
+    margin-right: 6px;
+}
