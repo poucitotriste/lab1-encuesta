@@ -13,6 +13,10 @@ import questions from "./data/questions.js";
 const App = () => {
   const [answers, setAnswers] = useState({});
 
+  const answered = Object.values(answers).filter(
+    (value) => value.trim() !== ""
+  ).length;
+
   const handleAnswer = (questionId, value) => {
     setAnswers((prev) => ({
       ...prev,
@@ -27,7 +31,7 @@ const App = () => {
 
   return (
     <>
-      <Header />
+      <Header answered={answered} total={questions.length} />
 
       <main>
         <Panel id="register" title="Registro">
