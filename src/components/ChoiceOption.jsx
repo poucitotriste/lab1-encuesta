@@ -1,9 +1,6 @@
-const ChoiceOption = ({ questionId, option }) => {
+const ChoiceOption = ({ questionId, option, checked, onAnswer }) => {
     const handleChange = (event) => {
-        console.log("Opción seleccionada:", {
-            questionId,
-            value: event.target.value,
-        });
+        onAnswer(questionId, event.target.value);
     };
 
     return (
@@ -13,6 +10,7 @@ const ChoiceOption = ({ questionId, option }) => {
                 name={`question-${questionId}`}
                 type="radio"
                 value={option.value}
+                checked={checked}
                 onChange={handleChange}
             />
 
