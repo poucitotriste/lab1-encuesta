@@ -94,7 +94,11 @@ const App = () => {
             number={3}
             total={questions.length}
           >
-            <TextAnswer questionId={questions[2].id} />
+            <TextAnswer
+              questionId={questions[2].id}
+              value={answers[questions[2].id] ?? ""}
+              onAnswer={handleAnswer}
+            />
           </QuestionCard>
 
           <button
