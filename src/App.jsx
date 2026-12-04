@@ -29,6 +29,10 @@ const App = () => {
     });
   };
 
+  const handleClear = () => {
+    setAnswers({});
+  };
+
   return (
     <>
       <Header answered={answered} total={questions.length} />
@@ -107,9 +111,8 @@ const App = () => {
 
           <button
             type="button"
-            onClick={() => {
-              console.log("Se pulsó Borrar mis respuestas");
-            }}
+            onClick={handleClear}
+            disabled={answered === 0}
           >
             Borrar mis respuestas
           </button>
