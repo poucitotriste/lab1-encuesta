@@ -67,6 +67,15 @@ const App = () => (
         >
           <TextAnswer questionId={questions[2].id} />
         </QuestionCard>
+
+        <button
+          type="button"
+          onClick={() => {
+            console.log("Se pulsó Borrar mis respuestas");
+          }}
+        >
+          Borrar mis respuestas
+        </button>
       </Panel>
 
       <Panel id="admin" title="Administración">
